@@ -46,7 +46,7 @@ on it and [Releases](#releases) for how a download is verified.
       v
     HomePods, and any other AirPlay speaker
 
-Both daemons are built from Nix with the patches in `nix/`, bundled into
+Both daemons are built from Nix with the patches in `patches/`, bundled into
 the app, and run as child processes of it for as long as it runs. One
 helper in the bundle, `Schtaap Engine.app` under Contents/Helpers, is the
 program the app spawns for both: it resolves every path from the app
